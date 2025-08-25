@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MindQuest - Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Smooch+Sans:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="main">
+      <!-- ======== Header ======== -->
+      <header class="header" id="header">
+        <a href="#" class="logo">Mind<span>Quest.</span></a>
+        <nav class="navbar">
+          <a href="#home" class="active">Home</a>
+          <a href="#quizzes">Quizzes</a>
+          <a href="#leaderboard">Leaderboard</a>
+          <a href="#about">About</a>
+        </nav>
+      </header>
+
+      <div class="container">
+        <section class="quiz-section">
+          <div class="quiz-box">
+            <h1>MindQuest Quiz</h1>
+            <div class="quiz-header">
+              <!-- Quiz Timer -->
+              <span class="timer">Time Left: 60s</span>
+              <span class="header-score">Score: 0 / 10</span>
+            </div>
+            <h2 class="question-text">What does HTML stands for:</h2>
+            <div class="option-list">
+              <!-- <div class="option">
+                <span>a. HyperText Markdown Language</span>
+              </div>
+              <div class="option">
+                <span>b. HyperText Markup Language</span>
+              </div>
+              <div class="option">
+                <span>c. Hyper Transfer Markup Language</span>
+              </div>
+              <div class="option">
+                <span>d. Hyperlink and Text Marking Language</span>
+              </div> -->
+            </div>
+            <div class="quiz-footer">
+              <button type="button" class="prev-btn"><i class="ri-arrow-left-s-line"></i> Prev</button>
+              <span class="question-total">1 of 10</span>
+              <button type="button" class="next-btn">Next <i class="ri-arrow-right-s-line"></i></button>
+            </div>
+          </div>
+
+          <div class="result-box">
+            <h2>Quiz Result!</h2>
+            <div class="percentage-container">
+              <div class="circular-progress">
+                <span class="progess-value">0%</span>
+              </div>
+
+              <h3>Score Achieved</h3>
+              <span class="score-text">0 out of 10</span>
+            </div>
+
+            <div class="buttons">
+              <button type="button" class="try-btn">Try Again</button>
+              <button type="button" class="goHome-btn">Go to Home</button>
+            </div>
+          </div>
+        </section>
+        <!-- ======== Home ======== -->
+        <section class="home">
+          <div class="home-content">
+            <h1>Welcome to MindQuest</h1>
+            <p>
+              Test your knowledge across multiple topics. You have
+              <strong>60 seconds</strong> to complete the quiz.
+            </p>
+            <button class="start-btn" type="button">
+              Start Quiz <i class="ri-play-large-line"></i>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div class="popup-info">
+      <h2>Quiz Guide</h2>
+      <span class="info"
+        >1. You will get <strong>60 seconds</strong> to complete the quiz.</span
+      ><br />
+      <span class="info"
+        >2. Each question has <strong>4 options</strong>, but only one is
+        correct.</span
+      ><br />
+      <span class="info"
+        >3. Use <strong>Next</strong> and <strong>Previous</strong> buttons to
+        navigate.</span
+      ><br />
+      <span class="info"
+        >4. Once you submit, your <strong>score</strong> and results will be
+        displayed.</span
+      ><br />
+      <span class="info"
+        >5. No going back after submission — answer carefully!</span
+      ><br />
+
+      <div class="btn-grp">
+        <button class="info-btn exit-btn" type="button">Exit Quiz</button>
+        <a href="#" class="info-btn continue-btn">Continue</a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="quiz.js"></script>
+  </body>
+</html>
